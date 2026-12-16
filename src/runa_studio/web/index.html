@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Руна — локальная студия русской озвучки и аудиокниг с эмоциями">
+  <title>Руна — студия озвучки</title>
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/projects" aria-label="Руна — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M12 39V9l24 30V9" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="24" cy="24" r="19" stroke="currentColor" stroke-width="1.2" opacity=".35"/>
+            <path d="M18 31h12" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>РУНА</strong>
+          <small>студия озвучки</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav-link" data-nav="projects" href="#/projects">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4.5h9.5A2.5 2.5 0 0 1 17 7v13H7.5A2.5 2.5 0 0 1 5 17.5v-13Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M5 17.5A2.5 2.5 0 0 1 7.5 15H17M9 8h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span>Проекты</span>
+        </a>
+        <a class="nav-link" data-nav="voices" href="#/voices">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3.5" width="6" height="11" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5M8.5 21h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span>Голоса</span>
+        </a>
+        <button class="nav-link nav-button" id="helpNav" type="button">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 4.5h8.2A2.8 2.8 0 0 1 17.5 7.3v12.2H8.7a2.2 2.2 0 0 1-2.2-2.2V4.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 17.3a2.2 2.2 0 0 1 2.2-2.1h8.8M9.5 8.2h4.5M9.5 11.2h3.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span>Справка</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div id="engineCard" class="engine-card">
+          <span class="engine-dot"></span>
+          <div>
+            <strong>Движок</strong>
+            <small>Проверяю…</small>
+          </div>
+        </div>
+        <p class="local-note">Локально · VoxCPM2 · 48 кГц</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="view" class="view" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <dialog id="modal" class="modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button id="modalClose" class="icon-button" type="button" aria-label="Закрыть">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </dialog>
+
+  <div id="jobDock" class="job-dock hidden" aria-live="polite"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
